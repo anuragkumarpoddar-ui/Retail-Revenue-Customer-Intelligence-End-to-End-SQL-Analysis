@@ -97,7 +97,6 @@ Retail-Revenue-Customer-Intelligence-SQL/
 ```
 
 
-
 ---
 
 ## Author & Contact
