@@ -56,7 +56,8 @@ flowchart LR
 * **Age Segments:** Customers aged **36+** generate **59.5%** of total revenue, while **18–25 Young Adults** post the highest Average Order Value (**502.86**).
 
 ### 5. Operational Timing (Shifts & Weekends)
-![Time-of-Day Shifts](images/slide_chart_shifts.png)
+![Time-of-Day Shifts](<img width="1830" height="1170" alt="1" src="https://github.com/user-attachments/assets/47de5281-a52a-4dce-9c69-5954d6affabf" />
+)
 * **Evening Shift (6 PM+)** accounts for **53.2% of all orders (1,062)**, nearly double Morning (`558`) and almost triple Afternoon (`377`).
 * **Weekend shoppers** spend **6.1% more per order** (`475.36` AOV vs. `448.05` on weekdays), generating **32.4%** of total revenue in just 2 days.
 
