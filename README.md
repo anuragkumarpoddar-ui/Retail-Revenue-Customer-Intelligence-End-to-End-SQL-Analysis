@@ -32,6 +32,7 @@ flowchart LR
 
 ---
 
+
 ## Key Business Insights
 
 ### 1. Revenue vs. Profitability by Category
